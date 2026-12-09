@@ -90,14 +90,19 @@ The latest updates, publications, and announcements from the group.
     </div>
     <div>
       <h3 style="margin: 0 0 0.5rem 0; font-size: 1.35rem; color: #111;">Dr. Rahul Gupta Elected as Scientific Advisory Board Member for TRTM (2027 &amp; 2028)</h3>
-      <p style="color: #444; margin: 0; line-height: 1.7;">
+      <p style="color: #444; margin: 0 0 1rem 0; line-height: 1.7;">
         Dr. Rahul Gupta has been elected as a Scientific Advisory Board member for the Transnational Round Table on Magnonics, High-Frequency Spintronics, and Ultrafast Magnetism (TRTM) conference for 2027 and 2028.
       </p>
-        <div style="margin-top: 1rem;">
-    <a href="https://trtm2027.sciencesconf.org/resource/page/id/2" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.85rem; font-weight: 600; color: #15803d; background: #f0fdf4; border: 1px solid #bbf7d0; padding: 0.35rem 0.8rem; border-radius: 6px; text-decoration: none;">
-      Source Page ↗
-    </a>
-  </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+        <a href="https://trtm2027.sciencesconf.org/resource/page/id/2" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.85rem; font-weight: 600; color: #15803d; background: #f0fdf4; border: 1px solid #bbf7d0; padding: 0.35rem 0.8rem; border-radius: 6px; text-decoration: none;">
+          Source Page ↗
+        </a>
+      </div>
+      <div class="news-photo-grid">
+        <div class="news-photo-item">
+          <img src="images/news/Picture_TRTM_V2.png" alt="Dr. Rahul Gupta participating in a panel discussion on Artificial Intelligence in Science: Where Are the Ethical Boundaries? at the TRTM 2026 international conference, Poland" loading="lazy">
+        </div>
+      </div>
     </div>
   </div>
 
