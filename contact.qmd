@@ -222,7 +222,7 @@ page-layout: full
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
       Open Positions
     </a>
-    <a href="https://forms.gle/aBcH72BCxUrPMwqh8" target="_blank" rel="noopener noreferrer" class="section-jump-link" style="color: #27ae60; border-color: #bbf7d0;">
+    <a href="https://forms.gle/1fqCPuaD4S78465y8" target="_blank" rel="noopener noreferrer" class="section-jump-link" style="color: #27ae60; border-color: #bbf7d0;">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
       Internship Application Form ↗
     </a>
@@ -348,7 +348,7 @@ page-layout: full
     </ul>
 
     <div class="position-footer">
-      <a href="https://forms.gle/aBcH72BCxUrPMwqh8" target="_blank" rel="noopener noreferrer" class="form-link-btn">
+      <a href="https://forms.gle/1fqCPuaD4S78465y8" target="_blank" rel="noopener noreferrer" class="form-link-btn">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
         Apply via Google Form ↗
       </a>
@@ -364,7 +364,7 @@ page-layout: full
       <h3 style="margin: 0 0 0.4rem 0; font-size: 1.25rem; font-weight: 700; color: #373531;">Application Summary</h3>
       <p style="margin: 0; color: #555; font-size: 0.95rem; line-height: 1.55;">
         • <strong>Postdoc, PhD &amp; Master's:</strong> Send a single PDF (CV &amp; brief statement) to <a href="mailto:rahulgupta@iitism.ac.in" style="color: #c26a4b; font-weight: 600;">rahulgupta@iitism.ac.in</a>.<br>
-        • <strong>Bachelor's Thesis &amp; Internships:</strong> Please apply directly through the <a href="https://forms.gle/aBcH72BCxUrPMwqh8" target="_blank" rel="noopener noreferrer" style="color: #27ae60; font-weight: 600;">Internship Google Form ↗</a>.
+        • <strong>Bachelor's Thesis &amp; Internships:</strong> Please apply directly through the <a href="https://forms.gle/1fqCPuaD4S78465y8" target="_blank" rel="noopener noreferrer" style="color: #27ae60; font-weight: 600;">Internship Google Form ↗</a>.
       </p>
     </div>
     <div>
@@ -400,24 +400,21 @@ page-layout: full
     </div>
 
     <div>
-      <h4 style="color: #666; margin-bottom: 0.75rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em;">Laboratory &amp; Office</h4>
+      <h4 style="color: #666; margin-bottom: 0.75rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em;">Office &amp; Laboratory </h4>
       <div style="display: flex; flex-direction: column; gap: 0.85rem; line-height: 1.6; color: #444; font-size: 0.95rem;">
         <div>
-          <strong style="color: #1e293b;">Office:</strong><br>
-          Room 527B, Academic Complex Building
-        </div>
-        <div>
-          <strong style="color: #1e293b;">Laboratory:</strong><br>
-          GHYAN Laboratory (Gupta laboratory for HYbrid quAntum systems &amp; spintroNics)
-        </div>
-        <div>
           <strong style="color: #1e293b;">Address:</strong><br>
+          Office: 527B, Academic Complex Building<br>
           Department of Physics<br>
           Academic Complex Building<br>
           Indian Institute of Technology (Indian School of Mines), Dhanbad<br>
           Sardar Patel Nagar, Dhanbad<br>
           Jharkhand, 826004<br>
           India
+        </div>
+         <div>
+          <strong style="color: #1e293b;">Laboratory:</strong><br>
+          GHYAN Laboratory (Gupta laboratory for HYbrid quAntum systems &amp; spintroNics)
         </div>
       </div>
     </div>
