@@ -254,21 +254,25 @@ page-layout: full
         <h3 class="position-title">1. Postdoctoral Positions</h3>
         <span style="display: block; font-size: 0.88rem; font-weight: 500; color: #7a7771; margin-top: 0.2rem;">(IPDF / NPDF / Fellowships)</span>
       </div>
-      <span class="position-badge active">Open</span>
+      <span class="position-badge active">Open &bull; IPDF 31 Dec 2026</span>
     </div>
 
     <p class="position-desc">
-      We invite motivated postdoctoral candidates with background in experimental condensed matter physics, spintronics, magnetism, or computational micromagnetics/multiphysics.
+      Applications are invited for the <strong>Institute Post-Doctoral Fellowship (IPDF)</strong> at IIT (ISM) Dhanbad in <strong>experimental NV center quantum sensing and/or spin-orbitronics</strong> (as well as candidates with background in magnetism or computational micromagnetics/multiphysics).
     </p>
 
     <ul class="position-details">
-      <li><strong>Fellowships:</strong> Open to candidates holding or applying for ANRF/SERB N-PDF, Institute Postdoctoral Fellowship (IPDF), CSIR, UGC, or other national fellowships.</li>
-      <li><strong>Form a Project:</strong> Prospective fellows are encouraged to contact the PI to jointly formulate and develop a competitive research project proposal.</li>
+      <li><strong>IPDF Benefits &amp; Tenure:</strong> ₹80,000/month + applicable HRA, ₹1,00,000 annual contingency grant, medical &amp; conference support, for up to 3 years.</li>
+      <li><strong>IPDF Eligibility (Deadline: 31 Dec 2026):</strong> PhD completed within the last 5 years (or thesis submitted), strong research track record, and at least two first-author papers in Q1/ABDC-A* journals indexed in WoS/ABDC.</li>
+      <li><strong>Other Fellowships:</strong> Open to candidates holding or applying for ANRF/SERB N-PDF, CSIR, UGC, or other national fellowships. Contact the PI with your CV and brief research statement to formulate a proposal.</li>
     </ul>
 
     <div class="position-footer">
-      <a href="mailto:rahulgupta@iitism.ac.in?subject=Postdoctoral%20Position%20Proposal%20-%20GHYAN%20Lab" class="position-apply-link">
+      <a href="mailto:rahulgupta@iitism.ac.in?subject=IPDF%20Postdoctoral%20Position%20-%20GHYAN%20Lab" class="position-apply-link">
         Contact PI to Form a Project &rarr;
+      </a>
+      <a href="https://ipdf.iitism.ac.in/" target="_blank" rel="noopener noreferrer" style="font-size: 0.85rem; color: #c26a4b; font-weight: 600; text-decoration: none;">
+        IPDF Portal ↗
       </a>
     </div>
   </div>

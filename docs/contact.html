@@ -412,21 +412,25 @@ ul.task-list li input[type="checkbox"] {
         <h3 class="position-title anchored">1. Postdoctoral Positions</h3>
         <span style="display: block; font-size: 0.88rem; font-weight: 500; color: #7a7771; margin-top: 0.2rem;">(IPDF / NPDF / Fellowships)</span>
       </div>
-      <span class="position-badge active">Open</span>
+      <span class="position-badge active">Open • IPDF 31 Dec 2026</span>
     </div>
 
     <p class="position-desc">
-      We invite motivated postdoctoral candidates with background in experimental condensed matter physics, spintronics, magnetism, or computational micromagnetics/multiphysics.
+      Applications are invited for the <strong>Institute Post-Doctoral Fellowship (IPDF)</strong> at IIT (ISM) Dhanbad in <strong>experimental NV center quantum sensing and/or spin-orbitronics</strong> (as well as candidates with background in magnetism or computational micromagnetics/multiphysics).
     </p>
 
     <ul class="position-details">
-      <li><strong>Fellowships:</strong> Open to candidates holding or applying for ANRF/SERB N-PDF, Institute Postdoctoral Fellowship (IPDF), CSIR, UGC, or other national fellowships.</li>
-      <li><strong>Form a Project:</strong> Prospective fellows are encouraged to contact the PI to jointly formulate and develop a competitive research project proposal.</li>
+      <li><strong>IPDF Benefits &amp; Tenure:</strong> ₹80,000/month + applicable HRA, ₹1,00,000 annual contingency grant, medical &amp; conference support, for up to 3 years.</li>
+      <li><strong>IPDF Eligibility (Deadline: 31 Dec 2026):</strong> PhD completed within the last 5 years (or thesis submitted), strong research track record, and at least two first-author papers in Q1/ABDC-A* journals indexed in WoS/ABDC.</li>
+      <li><strong>Other Fellowships:</strong> Open to candidates holding or applying for ANRF/SERB N-PDF, CSIR, UGC, or other national fellowships. Contact the PI with your CV and brief research statement to formulate a proposal.</li>
     </ul>
 
     <div class="position-footer">
-      <a href="mailto:rahulgupta@iitism.ac.in?subject=Postdoctoral%20Position%20Proposal%20-%20GHYAN%20Lab" class="position-apply-link">
+      <a href="mailto:rahulgupta@iitism.ac.in?subject=IPDF%20Postdoctoral%20Position%20-%20GHYAN%20Lab" class="position-apply-link">
         Contact PI to Form a Project →
+      </a>
+      <a href="https://ipdf.iitism.ac.in/" target="_blank" rel="noopener noreferrer" style="font-size: 0.85rem; color: #c26a4b; font-weight: 600; text-decoration: none;">
+        IPDF Portal ↗
       </a>
     </div>
   </div>
@@ -596,6 +600,289 @@ ul.task-list li input[type="checkbox"] {
 
 
 </main> <!-- /main -->
+<style>
+  .ipdf-floating-bar {
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    bottom: 14px;
+    z-index: 1040;
+    background: rgba(251, 252, 251, 0.96);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid #e0ddd7;
+    border-left: 4px solid #c26a4b;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(55, 53, 49, 0.14);
+    padding: 8px 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #373531;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+
+  .ipdf-floating-bar.is-hidden {
+    display: none !important;
+  }
+
+  .ipdf-bar-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(34, 197, 94, 0.12);
+    color: #15803d;
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    border-radius: 50px;
+    padding: 4px 11px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .ipdf-pulse-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #16a34a;
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.7);
+    animation: ipdfPulse 1.8s infinite;
+    flex-shrink: 0;
+  }
+
+  @keyframes ipdfPulse {
+    0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.7); }
+    70% { transform: scale(1); box-shadow: 0 0 0 7px rgba(22, 163, 74, 0); }
+    100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+  }
+
+  .ipdf-marquee-viewport {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    position: relative;
+    mask-image: linear-gradient(to right, transparent, black 24px, black calc(100% - 24px), transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 24px, black calc(100% - 24px), transparent);
+  }
+
+  .ipdf-marquee-track {
+    display: flex;
+    width: max-content;
+    align-items: center;
+    animation: ipdfScroll 34s linear infinite;
+  }
+
+  .ipdf-floating-bar:hover .ipdf-marquee-track {
+    animation-play-state: paused;
+  }
+
+  @keyframes ipdfScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  .ipdf-marquee-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding-right: 48px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: #373531;
+    white-space: nowrap;
+  }
+
+  .ipdf-marquee-item strong {
+    color: #1e293b;
+    font-weight: 700;
+  }
+
+  .ipdf-highlight {
+    color: #c26a4b;
+    font-weight: 700;
+  }
+
+  .ipdf-sep {
+    color: #cbd5e1;
+    font-weight: 700;
+  }
+
+  .ipdf-bar-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .ipdf-btn-details {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #373531 !important;
+    background: #ecebe5;
+    border: 1px solid #d8d4cc;
+    text-decoration: none !important;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .ipdf-btn-details:hover {
+    background: #e0ddd7;
+    transform: translateY(-1px);
+  }
+
+  .ipdf-btn-apply {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #ffffff !important;
+    background: #c26a4b;
+    border: 1px solid #c26a4b;
+    text-decoration: none !important;
+    white-space: nowrap;
+    box-shadow: 0 3px 10px rgba(194, 106, 75, 0.28);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .ipdf-btn-apply:hover {
+    background: #a8573a;
+    border-color: #a8573a;
+    transform: translateY(-1px);
+  }
+
+  .ipdf-close-btn {
+    background: transparent;
+    border: none;
+    color: #7a7771;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .ipdf-close-btn:hover {
+    background: #ecebe5;
+    color: #373531;
+  }
+
+  body.has-ipdf-bar {
+    padding-bottom: 74px;
+  }
+
+  @media (max-width: 767.98px) {
+    .ipdf-floating-bar {
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      padding: 8px 10px;
+      gap: 8px;
+      border-radius: 14px;
+    }
+    .ipdf-bar-badge {
+      padding: 3px 8px;
+      font-size: 0.66rem;
+    }
+    .ipdf-btn-details {
+      display: none;
+    }
+    .ipdf-btn-apply {
+      padding: 5px 11px;
+      font-size: 0.76rem;
+    }
+    .ipdf-marquee-item {
+      font-size: 0.82rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ipdf-marquee-track {
+      animation: none;
+    }
+  }
+</style>
+
+<div id="ipdfFloatingBar" class="ipdf-floating-bar" role="region" aria-label="Open Postdoctoral Position Announcement">
+  <span class="ipdf-bar-badge">
+    <span class="ipdf-pulse-dot" aria-hidden="true"></span>
+    Open Postdoc (IPDF)
+  </span>
+
+  <div class="ipdf-marquee-viewport">
+    <div class="ipdf-marquee-track">
+      <div class="ipdf-marquee-item">
+        <strong>Institute Post-Doctoral Fellowship (IPDF) at GHYAN Lab, IIT (ISM) Dhanbad</strong>
+        <span class="ipdf-sep">•</span>
+        <span>Experimental <span class="ipdf-highlight">NV Center Quantum Sensing</span> &amp;/or <span class="ipdf-highlight">Spin-Orbitronics</span></span>
+        <span class="ipdf-sep">•</span>
+        <span>₹80,000/month + HRA &amp; ₹1,00,000/yr Contingency (Up to 3 Years)</span>
+        <span class="ipdf-sep">•</span>
+        <span>Last Date: <span class="ipdf-highlight">31 December 2026</span></span>
+      </div>
+      <div class="ipdf-marquee-item" aria-hidden="true">
+        <strong>Institute Post-Doctoral Fellowship (IPDF) at GHYAN Lab, IIT (ISM) Dhanbad</strong>
+        <span class="ipdf-sep">•</span>
+        <span>Experimental <span class="ipdf-highlight">NV Center Quantum Sensing</span> &amp;/or <span class="ipdf-highlight">Spin-Orbitronics</span></span>
+        <span class="ipdf-sep">•</span>
+        <span>₹80,000/month + HRA &amp; ₹1,00,000/yr Contingency (Up to 3 Years)</span>
+        <span class="ipdf-sep">•</span>
+        <span>Last Date: <span class="ipdf-highlight">31 December 2026</span></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="ipdf-bar-actions">
+    <a href="contact.html#open-positions" class="ipdf-btn-details">Details</a>
+    <a href="https://ipdf.iitism.ac.in/" target="_blank" rel="noopener noreferrer" class="ipdf-btn-apply">Apply Now ↗</a>
+    <button id="ipdfBarCloseBtn" type="button" class="ipdf-close-btn" aria-label="Dismiss announcement" title="Dismiss">×</button>
+  </div>
+</div>
+
+<script>
+  (function() {
+    var bar = document.getElementById('ipdfFloatingBar');
+    var closeBtn = document.getElementById('ipdfBarCloseBtn');
+    if (!bar) return;
+
+    try {
+      if (sessionStorage.getItem('ghyan_ipdf_bar_dismissed') === '1') {
+        bar.classList.add('is-hidden');
+        document.body.classList.add('ipdf-bar-dismissed');
+        return;
+      }
+    } catch (e) {}
+
+    document.body.classList.add('has-ipdf-bar');
+
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function() {
+        bar.classList.add('is-hidden');
+        document.body.classList.remove('has-ipdf-bar');
+        document.body.classList.add('ipdf-bar-dismissed');
+        try {
+          sessionStorage.setItem('ghyan_ipdf_bar_dismissed', '1');
+        } catch (e) {}
+      });
+    }
+  })();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

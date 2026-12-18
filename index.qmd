@@ -73,6 +73,14 @@ toc: false
       padding: 8px 14px 8px 10px;
     }
   }
+  body.has-ipdf-bar .floating-tab {
+    bottom: 84px;
+  }
+  @media (max-width: 576px) {
+    body.has-ipdf-bar .floating-tab {
+      bottom: 74px;
+    }
+  }
   .floating-tab:hover {
     transform: translateY(-5px);
     box-shadow: 0 15px 35px rgba(0,0,0,0.08);
