@@ -1,0 +1,430 @@
+---
+pagetitle: "GHYANPedia"
+page-layout: full
+toc: false
+anchor-links: false
+include-in-header:
+  - text: |
+      <link rel="stylesheet" href="ghyanpedia.css">
+---
+
+```{=html}
+<div id="gpRoot" class="gp-root">
+
+  <!-- LOADING VIEW -->
+  <div id="gpLoadingView" class="gp-loading" aria-live="polite">
+    <div class="gp-spinner" aria-hidden="true"></div>
+    <span>Loading GHYANPedia…</span>
+  </div>
+
+  <!-- AUTH / LANDING VIEW -->
+  <section id="gpAuthView" class="gp-hidden" aria-label="GHYANPedia Sign In">
+    <div id="gpSetupNotice" class="gp-banner gp-hidden" role="status"></div>
+
+    <div class="gp-auth-layout">
+      <!-- Left: Hero & Features -->
+      <div>
+        <span class="gp-hero-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M8 7h8M8 11h6"/></svg>
+          Open Learning Portal &bull; GHYAN Lab
+        </span>
+
+        <h1 class="gp-hero-title">
+          Learn Physics &amp; Quantum Tech on <span>GHYANPedia</span>
+        </h1>
+
+        <p class="gp-hero-subtitle">
+          A dedicated video lecture and teaching-resource library by Dr. Rahul Gupta and the GHYAN Lab at IIT (ISM) Dhanbad. Sign in or create a free verified student account to stream lectures, download notes, and track your learning progress.
+        </p>
+
+        <div class="gp-feature-grid">
+          <div class="gp-feature-card">
+            <span class="gp-feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </span>
+            <div>
+              <h4>Video Lectures</h4>
+              <p>Structured classroom lectures, conceptual explainers, and lab walkthrough videos.</p>
+            </div>
+          </div>
+
+          <div class="gp-feature-card">
+            <span class="gp-feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </span>
+            <div>
+              <h4>Notes &amp; Slides</h4>
+              <p>Downloadable PDF handouts, derivation notes, slides, and reference primers.</p>
+            </div>
+          </div>
+
+          <div class="gp-feature-card">
+            <span class="gp-feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </span>
+            <div>
+              <h4>Problem Sets</h4>
+              <p>Practice sheets and worked examples to build analytical problem-solving skills.</p>
+            </div>
+          </div>
+
+          <div class="gp-feature-card">
+            <span class="gp-feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            </span>
+            <div>
+              <h4>Progress &amp; Bookmarks</h4>
+              <p>Save your favorite lectures and mark completed modules across sessions.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gp-topics-strip">
+          <span class="gp-topics-label">Topics</span>
+          <span class="gp-topic-chip">Foundation of Physics</span>
+          <span class="gp-topic-chip">Spintronics</span>
+          <span class="gp-topic-chip">Orbitronics</span>
+          <span class="gp-topic-chip">NV Quantum Sensing</span>
+          <span class="gp-topic-chip">THz Emitters</span>
+          <span class="gp-topic-chip">Solid State Physics</span>
+        </div>
+      </div>
+
+      <!-- Right: Auth Card -->
+      <div class="gp-auth-card">
+        <div class="gp-auth-card-header">
+          <h3 id="gpAuthCardTitle">Student Sign In</h3>
+          <p id="gpAuthCardSubtitle">Access lectures, slides, notes, and problem sets.</p>
+        </div>
+
+        <div id="gpAuthFeedback" class="gp-feedback gp-hidden" role="alert"></div>
+
+        <div id="gpAuthTabs" class="gp-tabs" role="tablist">
+          <button id="gpTabLogin" type="button" class="gp-tab active" role="tab">Sign In</button>
+          <button id="gpTabSignup" type="button" class="gp-tab" role="tab">Create Account</button>
+        </div>
+
+        <!-- Sign In Form -->
+        <form id="gpLoginForm" novalidate>
+          <div class="gp-field">
+            <label for="gpLoginEmail">Email Address</label>
+            <input id="gpLoginEmail" type="email" autocomplete="email" placeholder="student@university.edu" required>
+          </div>
+          <div class="gp-field">
+            <label for="gpLoginPassword">Password</label>
+            <input id="gpLoginPassword" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+          </div>
+          <div class="gp-form-meta">
+            <button id="gpForgotBtn" type="button" class="gp-link-btn">Forgot password?</button>
+          </div>
+          <button id="gpLoginSubmitBtn" type="submit" class="gp-btn gp-btn-primary gp-btn-full">Sign In</button>
+        </form>
+
+        <!-- Sign Up Form -->
+        <form id="gpSignupForm" class="gp-hidden" novalidate>
+          <div class="gp-field">
+            <label for="gpSignupName">Full Name</label>
+            <input id="gpSignupName" type="text" autocomplete="name" placeholder="Your full name" required>
+          </div>
+          <div class="gp-field">
+            <label for="gpSignupInstitution">Institution / College <span style="font-weight:400;color:var(--gp-text-muted);">(optional)</span></label>
+            <input id="gpSignupInstitution" type="text" autocomplete="organization" placeholder="e.g., IIT (ISM) Dhanbad">
+          </div>
+          <div class="gp-field">
+            <label for="gpSignupEmail">Email Address</label>
+            <input id="gpSignupEmail" type="email" autocomplete="email" placeholder="student@university.edu" required>
+          </div>
+          <div class="gp-field-row">
+            <div class="gp-field">
+              <label for="gpSignupPassword">Password</label>
+              <input id="gpSignupPassword" type="password" autocomplete="new-password" placeholder="Min. 6 characters" minlength="6" required>
+            </div>
+            <div class="gp-field">
+              <label for="gpSignupConfirm">Confirm Password</label>
+              <input id="gpSignupConfirm" type="password" autocomplete="new-password" placeholder="Repeat password" minlength="6" required>
+            </div>
+          </div>
+          <button id="gpSignupSubmitBtn" type="submit" class="gp-btn gp-btn-primary gp-btn-full">Create Free Account</button>
+          <p class="gp-field-hint" style="text-align:center;margin-top:0.65rem;">
+            A verification link will be sent to your email before first login.
+          </p>
+        </form>
+
+        <!-- Reset Password Form -->
+        <form id="gpResetForm" class="gp-hidden" novalidate>
+          <div class="gp-field">
+            <label for="gpResetEmail">Account Email Address</label>
+            <input id="gpResetEmail" type="email" autocomplete="email" placeholder="student@university.edu" required>
+          </div>
+          <button id="gpResetSubmitBtn" type="submit" class="gp-btn gp-btn-primary gp-btn-full" style="margin-bottom:0.85rem;">Send Reset Link</button>
+          <div style="text-align:center;">
+            <button id="gpBackToLoginBtn" type="button" class="gp-link-btn">← Back to Sign In</button>
+          </div>
+        </form>
+
+        <!-- Google Sign-In -->
+        <div id="gpGoogleWrap">
+          <div class="gp-divider">or</div>
+          <button id="gpGoogleBtn" type="button" class="gp-btn gp-btn-google">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+            </svg>
+            Continue with Google
+          </button>
+        </div>
+
+        <p class="gp-auth-note">
+          Open to external students, faculty, and researchers. Registration is free and requires a verified email address.
+        </p>
+
+        <!-- Shown only before Firebase keys are configured -->
+        <div id="gpPreviewBox" class="gp-preview-box gp-hidden">
+          <p><strong>Site Owner Preview:</strong> Explore the full video &amp; materials interface with sample data before connecting Firebase.</p>
+          <button id="gpPreviewBtn" type="button" class="gp-btn gp-btn-secondary gp-btn-sm">Preview Sample Library →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMAIL VERIFICATION VIEW -->
+  <section id="gpVerifyView" class="gp-hidden" aria-label="Verify Email">
+    <div class="gp-verify-card">
+      <div class="gp-verify-icon" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      </div>
+      <h2>Verify your email address</h2>
+      <p>We sent a verification link to your inbox. Please click the link to activate your GHYANPedia student account (check your spam/junk folder if you don't see it).</p>
+      <div id="gpVerifyEmailText" class="gp-verify-email"></div>
+
+      <div id="gpVerifyFeedback" class="gp-feedback gp-hidden" role="status"></div>
+
+      <div class="gp-verify-actions">
+        <button id="gpCheckVerifyBtn" type="button" class="gp-btn gp-btn-primary">I've Verified My Email</button>
+        <button id="gpResendVerifyBtn" type="button" class="gp-btn gp-btn-secondary">Resend Verification Email</button>
+        <button id="gpVerifySignOutBtn" type="button" class="gp-btn gp-btn-soft">Sign Out</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHENTICATED LIBRARY PORTAL VIEW -->
+  <section id="gpPortalView" class="gp-hidden" aria-label="GHYANPedia Library">
+    <div id="gpPortalBanner" class="gp-banner gp-hidden" role="status"></div>
+
+    <div class="gp-topbar">
+      <div>
+        <h2 id="gpWelcomeTitle" class="gp-welcome-title">Welcome</h2>
+        <div id="gpWelcomeSub" class="gp-welcome-sub"></div>
+      </div>
+      <div class="gp-topbar-actions">
+        <button id="gpAdminOpenBtn" type="button" class="gp-btn gp-btn-primary gp-btn-sm gp-hidden">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+          Manage Content
+        </button>
+        <button id="gpSignOutBtn" type="button" class="gp-btn gp-btn-secondary gp-btn-sm">Sign Out</button>
+      </div>
+    </div>
+
+    <!-- Stats Strip -->
+    <div class="gp-stats-grid">
+      <div class="gp-stat-card">
+        <div id="gpStatCourses" class="gp-stat-value">0</div>
+        <div class="gp-stat-label">Courses &amp; Modules</div>
+      </div>
+      <div class="gp-stat-card">
+        <div id="gpStatVideos" class="gp-stat-value">0</div>
+        <div class="gp-stat-label">Video Lectures</div>
+      </div>
+      <div class="gp-stat-card">
+        <div id="gpStatDocs" class="gp-stat-value">0</div>
+        <div class="gp-stat-label">Notes &amp; Materials</div>
+      </div>
+      <div class="gp-stat-card">
+        <div id="gpStatCompleted" class="gp-stat-value">0/0</div>
+        <div class="gp-stat-label">Completed</div>
+      </div>
+    </div>
+
+    <!-- Search & Filters -->
+    <div class="gp-toolbar">
+      <div class="gp-toolbar-row">
+        <div class="gp-search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="gpSearchInput" type="search" class="gp-search-input" placeholder="Search lectures, topics, notes, or course codes…">
+        </div>
+        <select id="gpCourseFilter" class="gp-filter-select" aria-label="Filter by course">
+          <option value="all">All Courses &amp; Modules</option>
+        </select>
+      </div>
+      <div id="gpTypeFilterGroup" class="gp-pill-group">
+        <button type="button" class="gp-filter-pill active" data-filter-type="all">All</button>
+        <button type="button" class="gp-filter-pill" data-filter-type="video">Videos</button>
+        <button type="button" class="gp-filter-pill" data-filter-type="notes">Lecture Notes</button>
+        <button type="button" class="gp-filter-pill" data-filter-type="slides">Slides</button>
+        <button type="button" class="gp-filter-pill" data-filter-type="problem-set">Problem Sets</button>
+        <button type="button" class="gp-filter-pill" data-filter-type="reading">Reading</button>
+        <button type="button" class="gp-filter-pill" data-filter-type="bookmarked">★ Bookmarked</button>
+      </div>
+    </div>
+
+    <!-- Courses & Materials Container -->
+    <div id="gpCoursesContainer"></div>
+  </section>
+
+  <!-- VIDEO / MATERIAL VIEWER MODAL -->
+  <div id="gpViewerModal" class="gp-modal-backdrop gp-hidden" role="dialog" aria-modal="true" aria-labelledby="gpViewerTitle">
+    <div class="gp-modal">
+      <div class="gp-modal-header">
+        <div>
+          <div id="gpViewerMeta" class="gp-course-badges" style="margin-bottom:0.4rem;"></div>
+          <h3 id="gpViewerTitle">Resource Title</h3>
+        </div>
+        <button id="gpViewerCloseBtn" type="button" class="gp-modal-close" aria-label="Close viewer">&times;</button>
+      </div>
+      <div id="gpViewerBody" class="gp-modal-body"></div>
+      <div class="gp-modal-footer">
+        <button id="gpViewerCompleteBtn" type="button" class="gp-btn gp-btn-secondary gp-btn-sm">Mark as Completed</button>
+        <a id="gpViewerExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="gp-btn gp-btn-primary gp-btn-sm">Open in New Tab ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADMIN CONTENT MANAGER MODAL -->
+  <div id="gpAdminModal" class="gp-modal-backdrop gp-hidden" role="dialog" aria-modal="true" aria-labelledby="gpAdminModalTitle">
+    <div class="gp-modal gp-modal-narrow">
+      <div class="gp-modal-header">
+        <div>
+          <h3 id="gpAdminModalTitle">Manage GHYANPedia Content</h3>
+          <p style="margin:0.2rem 0 0 0;font-size:0.84rem;color:var(--gp-text-muted);">Changes save directly to Firestore for all verified students.</p>
+        </div>
+        <button id="gpAdminCloseBtn" type="button" class="gp-modal-close" aria-label="Close manager">&times;</button>
+      </div>
+      <div class="gp-modal-body">
+        <div id="gpAdminFeedback" class="gp-feedback gp-hidden" role="alert"></div>
+
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:1rem;">
+          <div class="gp-tabs" style="margin:0;min-width:240px;">
+            <button id="gpAdminTabMaterials" type="button" class="gp-tab active">Materials</button>
+            <button id="gpAdminTabCourses" type="button" class="gp-tab">Courses</button>
+          </div>
+          <button id="gpSeedBtn" type="button" class="gp-btn gp-btn-soft gp-btn-sm">Load Starter Content</button>
+        </div>
+
+        <!-- Materials Admin Pane -->
+        <div id="gpAdminMaterialsPane">
+          <div class="gp-admin-form-box">
+            <h4 id="gpMatFormTitle">Add Video or Teaching Material</h4>
+            <form id="gpMatForm">
+              <div class="gp-field-row">
+                <div class="gp-field">
+                  <label for="gpMatCourse">Course / Module</label>
+                  <select id="gpMatCourse" required></select>
+                </div>
+                <div class="gp-field">
+                  <label for="gpMatType">Type</label>
+                  <select id="gpMatType">
+                    <option value="video">Video Lecture</option>
+                    <option value="notes">Lecture Notes</option>
+                    <option value="slides">Slides</option>
+                    <option value="problem-set">Problem Set</option>
+                    <option value="reading">Reading</option>
+                  </select>
+                </div>
+              </div>
+              <div class="gp-field">
+                <label for="gpMatTitle">Title</label>
+                <input id="gpMatTitle" type="text" placeholder="e.g., Lecture 1: Vector Calculus" required>
+              </div>
+              <div class="gp-field">
+                <label for="gpMatUrl">Video or Material URL</label>
+                <input id="gpMatUrl" type="url" placeholder="https://youtube.com/watch?v=... or Google Drive / PDF link" required>
+                <div class="gp-field-hint">Supports YouTube, Vimeo, Google Drive share links, direct MP4, PDFs, or any HTTPS link.</div>
+              </div>
+              <div class="gp-field-row">
+                <div class="gp-field">
+                  <label for="gpMatDuration">Duration / Size</label>
+                  <input id="gpMatDuration" type="text" placeholder="e.g., 42 min or 12 slides">
+                </div>
+                <div class="gp-field">
+                  <label for="gpMatLevel">Level</label>
+                  <input id="gpMatLevel" type="text" placeholder="e.g., Undergraduate / PhD">
+                </div>
+              </div>
+              <div class="gp-field">
+                <label for="gpMatDesc">Description</label>
+                <textarea id="gpMatDesc" placeholder="Brief summary of what students will learn…"></textarea>
+              </div>
+              <div class="gp-field-row" style="align-items:center;">
+                <div class="gp-field">
+                  <label for="gpMatOrder">Sort Order</label>
+                  <input id="gpMatOrder" type="number" value="1" min="0">
+                </div>
+                <label style="display:flex;align-items:center;gap:0.5rem;font-size:0.88rem;font-weight:600;cursor:pointer;margin-top:0.65rem;">
+                  <input id="gpMatPublished" type="checkbox" checked style="width:auto;">
+                  Published (visible to students)
+                </label>
+              </div>
+              <div style="display:flex;gap:0.5rem;margin-top:0.35rem;">
+                <button id="gpMatSaveBtn" type="submit" class="gp-btn gp-btn-primary gp-btn-sm">Save Material</button>
+                <button id="gpMatCancelEditBtn" type="button" class="gp-btn gp-btn-soft gp-btn-sm gp-hidden">Cancel Edit</button>
+              </div>
+            </form>
+          </div>
+          <div id="gpAdminMaterialList" class="gp-admin-list"></div>
+        </div>
+
+        <!-- Courses Admin Pane -->
+        <div id="gpAdminCoursesPane" class="gp-hidden">
+          <div class="gp-admin-form-box">
+            <h4 id="gpCourseFormTitle">Add New Course / Module</h4>
+            <form id="gpCourseForm">
+              <div class="gp-field-row">
+                <div class="gp-field">
+                  <label for="gpCourseCode">Course Code</label>
+                  <input id="gpCourseCode" type="text" placeholder="e.g., NBEP103">
+                </div>
+                <div class="gp-field">
+                  <label for="gpCourseOrder">Sort Order</label>
+                  <input id="gpCourseOrder" type="number" value="1" min="0">
+                </div>
+              </div>
+              <div class="gp-field">
+                <label for="gpCourseTitle">Course Title</label>
+                <input id="gpCourseTitle" type="text" placeholder="e.g., Foundation of Physics" required>
+              </div>
+              <div class="gp-field-row">
+                <div class="gp-field">
+                  <label for="gpCourseLevel">Level</label>
+                  <input id="gpCourseLevel" type="text" placeholder="e.g., Undergraduate">
+                </div>
+                <div class="gp-field">
+                  <label for="gpCourseTerm">Term / Format</label>
+                  <input id="gpCourseTerm" type="text" placeholder="e.g., Monsoon 2026 / Self-Paced">
+                </div>
+              </div>
+              <div class="gp-field">
+                <label for="gpCourseInstructor">Instructor</label>
+                <input id="gpCourseInstructor" type="text" placeholder="e.g., Dr. Rahul Gupta">
+              </div>
+              <div class="gp-field">
+                <label for="gpCourseDesc">Description</label>
+                <textarea id="gpCourseDesc" placeholder="Short overview of this course or module…"></textarea>
+              </div>
+              <div style="display:flex;gap:0.5rem;margin-top:0.35rem;">
+                <button id="gpCourseSaveBtn" type="submit" class="gp-btn gp-btn-primary gp-btn-sm">Save Course</button>
+                <button id="gpCourseCancelEditBtn" type="button" class="gp-btn gp-btn-soft gp-btn-sm gp-hidden">Cancel Edit</button>
+              </div>
+            </form>
+          </div>
+          <div id="gpAdminCourseList" class="gp-admin-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script type="module" src="ghyanpedia-app.js"></script>
+```

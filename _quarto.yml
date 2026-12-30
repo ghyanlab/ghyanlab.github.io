@@ -1,8 +1,13 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
   resources:
     - images/
+    - ghyanpedia.css
+    - ghyanpedia-config.js
+    - ghyanpedia-app.js
 
 website:
   title: "GHYAN"
@@ -24,6 +29,8 @@ website:
         text: People
       - href: teaching.qmd
         text: Teaching
+      - href: ghyanpedia.qmd
+        text: GHYANPedia
       - href: gallery.qmd
         text: Gallery
       - href: news.qmd

@@ -97,6 +97,18 @@ page-layout: full
     <div class="pub-year-line"></div>
   </div>
 
+<!-- PAPER 32 -->
+<a href="https://arxiv.org/abs/2612.37857" target="_blank" rel="noopener noreferrer" class="pub-card">
+  <div class="pub-img-wrapper">
+    <img src="images/journals/arxiv.svg" alt="arXiv:2612.37857">
+  </div>
+  <div class="pub-content">
+    <h3 class="pub-title">Interface-enhanced orbital torque enables low-threshold spin Hall nano-oscillators</h3>
+    <div class="pub-journal">arXiv:2612.37857 (2026)</div>
+    <p class="pub-authors">S. Ghosh, J.-G. Choi, D. Jo, U. Shashank, <strong style="color: #27ae60;">R. Gupta</strong>, N. Behera, L. Zeng, A. B. Yankovich, A. Kumar, E. Olsson, P. M. Oppeneer, and J. Åkerman</p>
+  </div>
+</a>
+
 <!-- PAPER 7 -->
 <a href="https://arxiv.org/abs/2401.10123" target="_blank" rel="noopener noreferrer" class="pub-card">
   <div class="pub-img-wrapper">
